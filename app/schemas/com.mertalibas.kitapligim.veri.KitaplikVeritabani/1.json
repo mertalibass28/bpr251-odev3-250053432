@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "93ac4a585a35cecf8db18cf596c8a714",
+    "entities": [
+      {
+        "tableName": "kitaplar",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `ad` TEXT NOT NULL, `yazar` TEXT NOT NULL, `tur` TEXT NOT NULL, `sayfaSayisi` INTEGER NOT NULL, `okunanSayfa` INTEGER NOT NULL, `puan` INTEGER, `openLibraryAnahtari` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ad",
+            "columnName": "ad",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "yazar",
+            "columnName": "yazar",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tur",
+            "columnName": "tur",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sayfaSayisi",
+            "columnName": "sayfaSayisi",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "okunanSayfa",
+            "columnName": "okunanSayfa",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "puan",
+            "columnName": "puan",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "openLibraryAnahtari",
+            "columnName": "openLibraryAnahtari",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '93ac4a585a35cecf8db18cf596c8a714')"
+    ]
+  }
+}

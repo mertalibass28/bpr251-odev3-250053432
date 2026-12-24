@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kimlik_satiri">BPR251 Ödev 3 | Mert Alibaş | 250053432</string>
+
+    <!-- Genel / Türler -->
+    <string name="tur_tumu">Tümü</string>
+    <string name="tur_roman">Roman</string>
+    <string name="tur_bilim">Bilim</string>
+    <string name="tur_tarih">Tarih</string>
+    <string name="tur_kisisel_gelisim">Kişisel Gelişim</string>
+    <string name="tur_diger">Diğer</string>
+
+    <!-- Liste Ekranı -->
+    <string name="liste_baslik">Kitaplığım</string>
+    <string name="ozet_satiri">%1$d kitap · %2$d/%3$d sayfa okundu</string>
+    <string name="bos_liste_mesaji">Bu türde henüz kitap yok.</string>
+    <string name="buton_ekle">Kitap Ekle</string>
+    <string name="buton_kitap_bul">Kitap Bul</string>
+    <string name="sayfa_bilgisi">%1$d / %2$d sayfa</string>
+    <string name="puan_bilgisi">Puan: %1$d/5</string>
+    <string name="puan_yok">Puanlanmadı</string>
+
+    <!-- Detay Ekranı -->
+    <string name="detay_baslik">Kitap Detayı</string>
+    <string name="geri_don">Geri</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı.</string>
+    <string name="etiket_yazar">Yazar</string>
+    <string name="etiket_tur">Tür</string>
+    <string name="etiket_okunan_sayfa">Okunan sayfa (0–%1$d)</string>
+    <string name="etiket_puan">Puan (1–5)</string>
+    <string name="buton_guncelle">Güncelle</string>
+    <string name="buton_paylas">Paylaş</string>
+    <string name="buton_sil">Sil</string>
+    <string name="hata_sayfa_araligi">Okunan sayfa 0 ile %1$d arasında olmalı.</string>
+    <string name="guncelleme_basarili">Kitap bilgileri güncellendi.</string>
+    <string name="paylas_sablon">%1$s — %2$s (%3$d/%4$d sayfa okundu)</string>
+    <string name="paylas_baslik">Kitabı Paylaş</string>
+    <string name="silme_onay_baslik">Kitabı Sil</string>
+    <string name="silme_onay_mesaj">"%1$s" kitaplığınızdan silinsin mi?</string>
+    <string name="evet_sil">Sil</string>
+    <string name="iptal">İptal</string>
+
+    <!-- Ekle Ekranı -->
+    <string name="ekle_baslik">Yeni Kitap Ekle</string>
+    <string name="etiket_kitap_adi">Kitap adı</string>
+    <string name="etiket_toplam_sayfa">Toplam sayfa (1–5000)</string>
+    <string name="buton_kaydet">Kaydet</string>
+    <string name="hata_bos_alan">Bu alan boş bırakılamaz.</string>
+    <string name="hata_sayfa_1_5000">Sayfa sayısı 1 ile 5000 arasında olmalı.</string>
+
+    <!-- Kitap Bul Ekranı -->
+    <string name="kitap_bul_baslik">Kitap Bul</string>
+    <string name="arama_ipucu">Kitap adı veya yazar ara…</string>
+    <string name="buton_ara">Ara</string>
+    <string name="hata_en_az_2_karakter">Aramak için en az 2 karakter girin.</string>
+    <string name="bekliyor_mesaji">Open Library üzerinde aramak için kitap adı veya yazar yazıp Ara düğmesine basın.</string>
+    <string name="yukleniyor_mesaji">Aranıyor…</string>
+    <string name="sonuc_bulunamadi">Sonuç bulunamadı</string>
+    <string name="yazar_bilinmiyor">Yazar bilinmiyor</string>
+    <string name="yil_bilinmiyor">Yıl bilinmiyor</string>
+    <string name="ilk_yayin_yili">İlk yayın: %1$s</string>
+    <string name="buton_kitapliga_ekle">Kitaplığa ekle</string>
+    <string name="zaten_kitaplikta">✓ Kitaplığında</string>
+    <string name="buton_tekrar_dene">Tekrar dene</string>
+    <string name="hata_baglanti">Bağlantı kurulamadı</string>
+    <string name="hata_http">İstek hatalı (kod %1$d)</string>
+    <string name="hata_serilestirme">Beklenmeyen yanıt</string>
+    <string name="dialog_sayfa_baslik">Kitaplığa Ekle</string>
+    <string name="dialog_sayfa_aciklama">"%1$s" için toplam sayfa sayısını girin (1–5000).</string>
+</resources>
